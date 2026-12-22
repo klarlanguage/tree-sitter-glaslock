@@ -3,7 +3,7 @@
  * @file Glaslock grammar for tree-sitter
  * @author ProCode Software
  * @license MIT
- * @see Syntax definition: https://github.com/ProCode-Software/klar/tree/main/internal/config/glaslock/parse.go
+ * @see Syntax definition: https://github.com/klarlanguage/klar/tree/main/internal/config/glaslock/parse.go
  */
 
 // TODO: Add explicit newline terminators between directives like tree-sitter-go?
